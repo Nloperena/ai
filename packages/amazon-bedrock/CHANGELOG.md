@@ -1,5 +1,11 @@
 # @ai-sdk/amazon-bedrock
 
+## 5.0.67
+
+### Patch Changes
+
+- 5d2229e: feat(amazon-bedrock): add model family setting for embeddings to support ARN
+
 ## 5.0.66
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # @ai-sdk/harness-acp
 
+## 1.0.31
+
+### Patch Changes
+
+- 14d4fc0: feat(harness): allow changing harness settings between turns via `prepareCall()` support on `HarnessAgent`
+- Updated dependencies [14d4fc0]
+  - @ai-sdk/harness@1.0.93
+
 ## 1.0.30
 
 ### Patch Changes
