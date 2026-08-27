@@ -8,6 +8,7 @@ const quickstarts = [
   ['Next.js Pages Router', '/docs/getting-started/nextjs-pages-router'],
   ['SvelteKit', '/docs/getting-started/svelte'],
   ['Nuxt', '/docs/getting-started/nuxt'],
+  ['Astro', '/docs/getting-started/astro'],
   ['Node.js', '/docs/getting-started/nodejs'],
   ['Expo', '/docs/getting-started/expo'],
 ] as const;
